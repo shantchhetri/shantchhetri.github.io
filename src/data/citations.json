@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "source": "OpenAlex",
   "sourceUrl": "https://openalex.org/authors/A5094084314",
-  "citations": 58,
+  "citations": 59,
   "hIndex": 4,
   "i10Index": 2,
   "perYear": [
@@ -16,7 +16,7 @@
     },
     {
       "year": 2026,
-      "citations": 28
+      "citations": 29
     }
   ],
   "byDoi": {
@@ -27,8 +27,8 @@
     "10.1021/acs.jpclett.6c01870": 1,
     "10.1039/d4ra01499e": 11,
     "10.1021/acs.jpcc.4c01133": 5,
+    "10.1021/acs.jpclett.4c02535": 4,
     "10.1002/asia.202401429": 4,
-    "10.1021/acs.jpclett.4c02535": 3,
     "10.1039/d5tc04219d": 0,
     "10.1021/acs.jpcc.6c03722": 0,
     "10.1021/acs.jpclett.6c03740": 0
